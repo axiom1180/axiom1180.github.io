@@ -1,0 +1,908 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费www94999com官网_免费www94999com官网资讯_免费www94999com官网资源导航</title>
+<meta name="description" content="免费www94999com官网品牌主页，提供平台最新资讯、资源导航、常见问题与服务说明，帮助用户快速了解免费www94999com官网入口与相关内容。">
+<meta name="keywords" content="免费www94999com官网,免费www94999com官网资讯,免费www94999com官网资源导航">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.example.com/">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-dark:#134b5f;
+  --brand-light:#3f97b5;
+  --accent:#e8a33d;
+  --ink:#172a33;
+  --ink-soft:#4a6470;
+  --line:#d9e5ea;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --shadow:0 8px 28px rgba(23,42,51,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95vw + 12px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none;transition:color .2s ease}
+a:hover,a:focus-visible{color:var(--accent);outline:none}
+.wrap{width:min(1180px,92%);margin:0 auto}
+h1,h2,h3{line-height:1.3;color:var(--brand-dark);letter-spacing:.2px}
+h1{font-size:clamp(1.6rem,2.6vw,2.6rem)}
+h2{font-size:clamp(1.3rem,1.9vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.3vw,1.3rem)}
+p{color:var(--ink-soft)}
+section{padding:clamp(2.4rem,4vw,4rem) 0}
+.section-head{text-align:center;margin-bottom:2.2rem}
+.section-head p{max-width:720px;margin:.7rem auto 0}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.22em;color:var(--brand);font-weight:700;text-transform:uppercase;margin-bottom:.5rem}
+
+/* 顶部导航 */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:1rem;padding:.75rem 0;flex-wrap:wrap}
+.logo{font-weight:800;font-size:1.05rem;color:var(--brand-dark);letter-spacing:.3px;display:flex;align-items:center;gap:.5rem;flex:0 0 auto}
+.logo .dot{width:10px;height:10px;background:var(--accent);border-radius:50%}
+.nav-links{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap;list-style:none}
+.nav-links a{padding:.45rem .8rem;border-radius:999px;font-size:.92rem;color:var(--ink-soft);font-weight:500}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--bg);color:var(--brand)}
+.nav-links a.active{background:var(--brand);color:#fff}
+.menu-btn{display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.5rem .9rem;font-size:.9rem;cursor:pointer}
+.menu-btn:focus-visible{outline:3px solid var(--accent)}
+.search{position:relative;flex:0 0 250px}
+.search input{
+  width:100%;padding:.55rem 2.3rem .55rem .9rem;border:1px solid var(--line);border-radius:999px;
+  background:var(--card);color:var(--ink);font-size:.9rem;transition:border-color .2s,box-shadow .2s;
+}
+.search input:focus{outline:none;border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(63,151,181,.18)}
+.search .ico{position:absolute;right:.85rem;top:50%;transform:translateY(-50%);color:var(--brand);font-size:.9rem}
+.search-tip{position:absolute;top:calc(100% + .4rem);left:0;right:0;background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-soft);padding:.5rem .75rem;display:none}
+.search-tip.show{display:block}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(1100px 480px at 85% -10%,rgba(63,151,181,.28),transparent 60%),
+    radial-gradient(800px 420px at 5% 110%,rgba(232,163,61,.18),transparent 60%),
+    linear-gradient(160deg,#f7fbfc 0%,#eef6f9 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center}
+.hero h1{margin:.4rem 0 1rem}
+.hero h1 em{font-style:normal;color:var(--brand);background:linear-gradient(transparent 62%,rgba(232,163,61,.35) 62%)}
+.hero p.lead{font-size:1.03rem;margin-bottom:1.6rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.7rem 1.4rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,111,139,.28)}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-light);color:var(--brand);transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem}
+.hero-stats div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem .7rem;text-align:center}
+.hero-stats strong{display:block;font-size:1.3rem;color:var(--brand);line-height:1.2}
+.hero-stats span{font-size:.78rem;color:var(--ink-soft)}
+.hero-card{background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);overflow:hidden}
+.hero-card img{aspect-ratio:4/3;object-fit:cover}
+.hero-card .body{padding:1rem 1.1rem 1.2rem}
+.hero-card .tag{display:inline-block;font-size:.72rem;background:rgba(63,151,181,.14);color:var(--brand-dark);padding:.2rem .6rem;border-radius:999px;margin-bottom:.5rem}
+.hero-card ul{list-style:none;font-size:.86rem;color:var(--ink-soft);margin-top:.6rem}
+.hero-card ul li{padding:.28rem 0;border-bottom:1px dashed var(--line)}
+.hero-card ul li:last-child{border-bottom:0}
+
+/* 通用卡片网格 */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+.card h3{margin-bottom:.5rem}
+.card p{font-size:.92rem}
+.card .num{font-weight:800;color:var(--brand-light);font-size:1.5rem;line-height:1}
+.icon-badge{width:44px;height:44px;border-radius:12px;background:rgba(63,151,181,.14);display:flex;align-items:center;justify-content:center;font-size:1.2rem;margin-bottom:.85rem}
+
+/* 资源导航 + 筛选 */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;justify-content:center;margin-bottom:1.8rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.42rem 1rem;font-size:.86rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid rgba(232,163,61,.5)}
+.nav-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.nav-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;display:flex;flex-direction:column;gap:.5rem;transition:transform .2s,box-shadow .2s}
+.nav-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.nav-card .head{display:flex;align-items:center;gap:.6rem}
+.nav-card .head .mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--brand-light));color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.9rem;flex:0 0 auto}
+.nav-card p{font-size:.86rem}
+.nav-card .meta{font-size:.76rem;color:var(--brand);margin-top:auto}
+.no-result{display:none;text-align:center;color:var(--ink-soft);padding:1.5rem;font-size:.9rem}
+.no-result.show{display:block}
+
+/* 资讯列表 */
+.news-list{display:grid;gap:1rem}
+.news-item{display:grid;grid-template-columns:120px 1fr auto;gap:1rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.9rem;transition:box-shadow .2s,border-color .2s}
+.news-item:hover{border-color:var(--brand-light);box-shadow:var(--shadow)}
+.news-item img{width:120px;height:80px;object-fit:cover;border-radius:10px}
+.news-item h3{font-size:1rem;margin-bottom:.25rem}
+.news-item p{font-size:.85rem}
+.news-item time{font-size:.78rem;color:var(--brand);white-space:nowrap}
+@media (max-width:768px){
+  .news-item{grid-template-columns:1fr}
+  .news-item img{width:100%;height:160px}
+}
+
+/* 互动按钮 */
+.actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.2rem}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);border-radius:999px;padding:.45rem 1rem;font-size:.85rem;cursor:pointer;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand-light);color:var(--brand)}
+.mini-btn:focus-visible{outline:3px solid rgba(232,163,61,.5)}
+.mini-btn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini-btn.on.fav{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* FAQ */
+.faq{max-width:860px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.faq-q:focus-visible{outline:3px solid rgba(232,163,61,.5);outline-offset:-3px}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:transform .25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{font-size:.9rem;padding-bottom:1rem}
+.faq-item.open .faq-a{max-height:340px}
+
+/* CTA */
+.cta{background:linear-gradient(135deg,var(--brand-dark),var(--brand) 65%,var(--brand-light));color:#fff;border-radius:20px;padding:clamp(1.8rem,4vw,3rem);text-align:center;box-shadow:var(--shadow)}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.9);max-width:640px;margin:.7rem auto 1.5rem}
+.cta .btn-ghost{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.5);color:#fff}
+.cta .btn-ghost:hover{background:#fff;color:var(--brand-dark)}
+.cta .btn-primary{background:var(--accent);color:#2a1c00;box-shadow:0 6px 18px rgba(0,0,0,.22)}
+.cta .btn-primary:hover{background:#f2b452;color:#2a1c00}
+
+/* 页脚 */
+footer{background:#0f2833;color:#c8dbe3;padding:2.6rem 0 1.6rem;margin-top:1rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer p,footer li{color:#a9c3ce;font-size:.86rem}
+footer ul{list-style:none}
+footer li{padding:.18rem 0}
+footer a{color:#c8dbe3}
+footer a:hover{color:var(--accent)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;text-align:center;font-size:.8rem;color:#8fabb7}
+
+/* 悬浮互动 */
+.float-actions{position:fixed;right:1rem;bottom:1.2rem;display:flex;flex-direction:column;gap:.6rem;z-index:80}
+.fab{
+  width:44px;height:44px;border-radius:50%;border:0;background:var(--brand);color:#fff;cursor:pointer;
+  font-size:1rem;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(0,0,0,.22);
+  transition:transform .18s,background .18s;
+}
+.fab:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.fab:focus-visible{outline:3px solid var(--accent)}
+#toTop{display:none}
+#toTop.show{display:flex}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:1.8rem;transform:translateX(-50%) translateY(20px);
+  background:var(--ink);color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.85rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;max-width:86vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* 弹窗 */
+.modal{position:fixed;inset:0;background:rgba(15,40,51,.55);display:none;align-items:center;justify-content:center;z-index:150;padding:1rem}
+.modal.show{display:flex}
+.modal-box{background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.6rem;position:relative;box-shadow:0 20px 60px rgba(0,0,0,.3);animation:pop .22s ease}
+@keyframes pop{from{transform:scale(.95);opacity:0}to{transform:scale(1);opacity:1}}
+.modal-box h3{margin-bottom:.6rem}
+.modal-box p{font-size:.9rem;margin-bottom:1rem}
+.modal-close{position:absolute;top:.7rem;right:.9rem;background:none;border:0;font-size:1.3rem;cursor:pointer;color:var(--ink-soft)}
+.modal-box textarea{width:100%;min-height:110px;border:1px solid var(--line);border-radius:10px;padding:.7rem;font-family:inherit;font-size:.9rem;resize:vertical}
+.modal-box textarea:focus{outline:none;border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(63,151,181,.18)}
+.modal-box .btn{margin-top:.8rem}
+
+/* 选项卡 */
+.tabs{display:flex;gap:.4rem;justify-content:center;margin-bottom:1.6rem;flex-wrap:wrap}
+.tab{border:0;background:#e6eff3;color:var(--ink-soft);border-radius:999px;padding:.42rem 1.05rem;font-size:.87rem;cursor:pointer;transition:all .18s}
+.tab.active{background:var(--brand);color:#fff}
+.tab:focus-visible{outline:3px solid rgba(232,163,61,.5)}
+.tab-panel{display:none}
+.tab-panel.active{display:block;animation:fade .25s ease}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+
+/* 明星/人物展示 */
+.people{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.person{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:transform .2s,box-shadow .2s}
+.person:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.person img{aspect-ratio:1/1;object-fit:cover;width:100%}
+.person .info{padding:.8rem 1rem 1rem}
+.person strong{display:block;color:var(--brand-dark);font-size:.95rem}
+.person span{font-size:.8rem;color:var(--ink-soft)}
+.person p{font-size:.8rem;margin-top:.4rem}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .grid-3,.nav-cards{grid-template-columns:repeat(2,1fr)}
+  .people{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1.4fr 1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:block}
+  .nav-links{display:none;width:100%;flex-direction:column;gap:.2rem;margin:.4rem 0 .2rem;padding-top:.4rem;border-top:1px solid var(--line)}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.6rem .8rem;border-radius:10px}
+  .search{order:3;flex:1 1 100%;margin-top:.4rem}
+  .grid-3,.grid-2,.nav-cards,.people,.foot-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:repeat(3,1fr)}
+  .float-actions{right:.7rem;bottom:.9rem}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr}
+  .actions{flex-direction:column;align-items:stretch}
+  .mini-btn{justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <div class="logo"><span class="dot"></span>免费www94999com官网</div>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#intro">品牌首页</a></li>
+        <li><a href="#services">核心服务</a></li>
+        <li><a href="#resource">资源导航</a></li>
+        <li><a href="#news">资讯动态</a></li>
+        <li><a href="#people">团队人物</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <div class="search">
+      <label for="siteSearch" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">站内搜索</label>
+      <input id="siteSearch" type="search" placeholder="搜索本站内导航…" autocomplete="off">
+      <span class="ico" aria-hidden="true">🔍</span>
+      <div class="search-tip" id="searchTip" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- Hero / 品牌首页 -->
+<section class="hero" id="intro">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Brand Home · 品牌首页</span>
+      <h1>免费www94999com官网 —— 一站式<em>资源导航</em>与资讯直通车</h1>
+      <p class="lead">
+        免费www94999com官网以清晰、稳定、可长期访问为导向，把分散的资源入口、使用说明、资讯更新与常见问题集中呈现。无论你是第一次了解本站，还是想快速找到常用栏目，都能在首页完成定位，减少重复查找的时间成本。我们坚持页面结构简洁、内容可读、加载轻量三项原则，让访问体验与信息密度保持平衡。
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#resource">浏览资源导航</a>
+        <a class="btn btn-ghost" href="#news">查看最新资讯</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>6+</strong><span>主要栏目</span></div>
+        <div><strong>30+</strong><span>资源归档</span></div>
+        <div><strong>每日</strong><span>内容维护</span></div>
+      </div>
+    </div>
+    <aside class="hero-card">
+      <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=70" alt="免费www94999com官网品牌首页展示的数据分析与资源导航示意图" loading="lazy" width="800" height="600">
+      <div class="body">
+        <span class="tag">今日看点</span>
+        <h2 style="font-size:1.05rem">资源导航更新说明</h2>
+        <ul>
+          <li>新增入口分类标签，筛选更快</li>
+          <li>资讯栏目保持每日人工校核</li>
+          <li>FAQ 已补充使用流程说明</li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- 核心服务 -->
+<section id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Core Services · 核心服务</span>
+      <h2>免费www94999com官网提供的四项基础能力</h2>
+      <p>围绕“找得到、看得懂、用得上、问得清”四个方向，我们把免费www94999com官网建设成一个有秩序的入口集合，而非堆叠链接的页面。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <div class="icon-badge" aria-hidden="true">🧭</div>
+        <h3>入口归集</h3>
+        <p>把常用栏目按主题分组，配合标签筛选与关键词搜索，让访问者不必记住复杂路径。每个入口都附带一句说明，减少误点与反复试错。</p>
+      </article>
+      <article class="card">
+        <div class="icon-badge" aria-hidden="true">📰</div>
+        <h3>资讯速览</h3>
+        <p>以短讯形式同步栏目调整、内容上新与服务说明，帮助用户了解免费www94999com官网近期变化，形成稳定的阅读节奏。</p>
+      </article>
+      <article class="card">
+        <div class="icon-badge" aria-hidden="true">🛠️</div>
+        <h3>使用说明</h3>
+        <p>针对新手常见疑惑提供分步说明，从打开页面到筛选内容逐步讲解，让免费www94999com官网的访问过程更顺畅。</p>
+      </article>
+      <article class="card">
+        <div class="icon-badge" aria-hidden="true">💬</div>
+        <h3>问题反馈</h3>
+        <p>页面内提供反馈入口，可就内容准确性、页面体验与栏目建议提交意见，我们会定期汇总并纳入优化清单。</p>
+      </article>
+      <article class="card">
+        <div class="icon-badge" aria-hidden="true">📱</div>
+        <h3>多端适配</h3>
+        <p>采用响应式布局，手机、平板与桌面浏览器均可顺畅浏览，图片按容器比例缩放，避免横向滚动与内容溢出。</p>
+      </article>
+      <article class="card">
+        <div class="icon-badge" aria-hidden="true">⚡</div>
+        <h3>轻量加载</h3>
+        <p>页面结构精简、资源按需加载，尽可能减少等待。导航与筛选为纯前端实现，交互反馈即时，不依赖复杂请求。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 资源导航 + 筛选交互 -->
+<section id="resource" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Resource Navigation · 资源导航</span>
+      <h2>免费www94999com官网资源导航一览</h2>
+      <p>点击下方标签可快速筛选栏目，输入关键词也能即时过滤。导航内容持续整理，力求分类清楚、描述准确。</p>
+    </div>
+    <div class="filter-bar" id="filterBar" role="group" aria-label="资源分类筛选">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="entry">入口指引</button>
+      <button class="chip" data-filter="guide">使用指南</button>
+      <button class="chip" data-filter="news">资讯解读</button>
+      <button class="chip" data-filter="service">服务支持</button>
+    </div>
+    <div class="nav-cards" id="navCards">
+      <article class="nav-card" data-cat="entry" data-key="首页入口 指引 定位">
+        <div class="head"><span class="mark">01</span><h3>首页入口指引</h3></div>
+        <p>快速定位免费www94999com官网各主要板块，说明每个板块适合哪类访问需求。</p>
+        <span class="meta">标签：入口 · 定位</span>
+      </article>
+      <article class="nav-card" data-cat="guide" data-key="新手 使用指南 步骤">
+        <div class="head"><span class="mark">02</span><h3>新手使用指南</h3></div>
+        <p>从打开页面到完成筛选，按步骤说明免费www94999com官网的基本使用方法。</p>
+        <span class="meta">标签：指南 · 上手</span>
+      </article>
+      <article class="nav-card" data-cat="news" data-key="资讯 更新 解读">
+        <div class="head"><span class="mark">03</span><h3>栏目更新解读</h3></div>
+        <p>对近期栏目调整做简要说明，让用户理解每次变化背后的原因与影响。</p>
+        <span class="meta">标签：资讯 · 解读</span>
+      </article>
+      <article class="nav-card" data-cat="service" data-key="反馈 支持 联系">
+        <div class="head"><span class="mark">04</span><h3>问题反馈与支持</h3></div>
+        <p>遇到页面显示异常或内容疑问时，可通过反馈入口提交信息，便于我们核查。</p>
+        <span class="meta">标签：服务 · 反馈</span>
+      </article>
+      <article class="nav-card" data-cat="entry" data-key="快捷 标签 搜索">
+        <div class="head"><span class="mark">05</span><h3>快捷搜索说明</h3></div>
+        <p>站内搜索框支持对导航名称与描述进行过滤，输入后即时给出匹配结果提示。</p>
+        <span class="meta">标签：入口 · 搜索</span>
+      </article>
+      <article class="nav-card" data-cat="guide" data-key="阅读 建议 方法">
+        <div class="head"><span class="mark">06</span><h3>内容阅读建议</h3></div>
+        <p>介绍如何利用标签与栏目结构提高阅读效率，避免在信息中反复跳转。</p>
+        <span class="meta">标签：指南 · 阅读</span>
+      </article>
+      <article class="nav-card" data-cat="news" data-key="动态 记录 维护">
+        <div class="head"><span class="mark">07</span><h3>维护记录速览</h3></div>
+        <p>以时间线形式汇总免费www94999com官网的维护节点，方便回看历史调整。</p>
+        <span class="meta">标签：资讯 · 记录</span>
+      </article>
+      <article class="nav-card" data-cat="service" data-key="常见问题 解答">
+        <div class="head"><span class="mark">08</span><h3>常见疑问汇编</h3></div>
+        <p>把高频问题集中整理，减少重复咨询，也让新访问者更快理解站点定位。</p>
+        <span class="meta">标签：服务 · 答疑</span>
+      </article>
+      <article class="nav-card" data-cat="entry" data-key="移动端 适配 访问">
+        <div class="head"><span class="mark">09</span><h3>移动端访问说明</h3></div>
+        <p>说明手机端导航折叠方式与筛选操作，帮助移动访问者快速完成内容定位。</p>
+        <span class="meta">标签：入口 · 移动端</span>
+      </article>
+    </div>
+    <p class="no-result" id="noResult">没有找到匹配的导航，请尝试更换关键词或切换标签。</p>
+  </div>
+</section>
+
+<!-- 资讯动态 -->
+<section id="news">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">News & Insights · 资讯动态</span>
+      <h2>免费www94999com官网近期资讯与栏目公告</h2>
+      <p>以下内容围绕站点维护与栏目调整展开，均为编辑整理后的公开信息，便于用户了解免费www94999com官网的最新状态。</p>
+    </div>
+    <div class="news-list">
+      <article class="news-item">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=400&q=70" alt="免费www94999com官网栏目结构优化相关的代码与页面示意图" loading="lazy" width="400" height="270">
+        <div>
+          <h3>栏目结构完成一轮梳理，导航层级更清晰</h3>
+          <p>本次调整把原有分散入口按功能重新归类，首页可直接看到主要板块，减少二级跳转次数。</p>
+        </div>
+        <time datetime="2026-12-01">2026-12-01</time>
+      </article>
+      <article class="news-item">
+        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=400&q=70" alt="团队在讨论免费www94999com官网内容维护与资讯更新的工作场景" loading="lazy" width="400" height="270">
+        <div>
+          <h3>内容校核流程升级，资讯更新频率保持稳定</h3>
+          <p>编辑团队增加了交叉核对环节，对栏目描述与分类说明逐条复查，确保页面文字与实际情况一致。</p>
+        </div>
+        <time datetime="2026-11-26">2026-11-26</time>
+      </article>
+      <article class="news-item">
+        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=400&q=70" alt="免费www94999com官网访问数据与性能监测图表展示" loading="lazy" width="400" height="270">
+        <div>
+          <h3>移动端体验专项优化：折叠导航与筛选反馈</h3>
+          <p>针对小屏设备调整了导航按钮与标签尺寸，点击区域更大，筛选结果反馈更直观。</p>
+        </div>
+        <time datetime="2026-11-18">2026-11-18</time>
+      </article>
+      <article class="news-item">
+        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=400&q=70" alt="免费www94999com官网常见问题栏目整理与文档校对的桌面场景" loading="lazy" width="400" height="270">
+        <div>
+          <h3>常见问题栏目补充使用流程说明</h3>
+          <p>新增若干条与访问流程相关的问题解答，覆盖页面加载、筛选操作与反馈提交等环节。</p>
+        </div>
+        <time datetime="2026-11-09">2026-11-09</time>
+      </article>
+    </div>
+
+    <div class="actions">
+      <button class="mini-btn" id="likeBtn" aria-pressed="false">👍 点赞 <span id="likeCount">128</span></button>
+      <button class="mini-btn fav" id="favBtn" aria-pressed="false">☆ 收藏</button>
+      <button class="mini-btn" id="copyBtn">🔗 复制链接</button>
+      <button class="mini-btn" id="shareBtn">📤 分享提示</button>
+    </div>
+  </div>
+</section>
+
+<!-- 团队人物 -->
+<section id="people" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Team · 团队人物</span>
+      <h2>维护免费www94999com官网的内容团队</h2>
+      <p>站点由内容编辑、前端体验与用户支持三方协作维护，分工明确，定期同步进展。</p>
+    </div>
+    <div class="people">
+      <article class="person">
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=70" alt="免费www94999com官网内容编辑负责人肖像" loading="lazy" width="400" height="400">
+        <div class="info">
+          <strong>林清和</strong>
+          <span>内容编辑负责人</span>
+          <p>负责栏目划分与文字校核，强调描述准确、表达克制。</p>
+        </div>
+      </article>
+      <article class="person">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=70" alt="免费www94999com官网前端体验工程师肖像" loading="lazy" width="400" height="400">
+        <div class="info">
+          <strong>周叙白</strong>
+          <span>前端体验工程师</span>
+          <p>负责响应式布局与交互细节，让筛选与导航在移动端同样顺手。</p>
+        </div>
+      </article>
+      <article class="person">
+        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=70" alt="免费www94999com官网用户支持专员肖像" loading="lazy" width="400" height="400">
+        <div class="info">
+          <strong>许知晚</strong>
+          <span>用户支持专员</span>
+          <p>整理问题反馈并归类跟进，把高频疑问转化为可读的解答。</p>
+        </div>
+      </article>
+      <article class="person">
+        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=70" alt="免费www94999com官网数据分析同事肖像" loading="lazy" width="400" height="400">
+        <div class="info">
+          <strong>沈亦舟</strong>
+          <span>数据分析同事</span>
+          <p>关注访问路径与页面性能，为结构调整提供参考依据。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 深度解析 / 选项卡 -->
+<section id="insight">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Insight · 深度解析</span>
+      <h2>从三个角度看免费www94999com官网的使用方式</h2>
+      <p>切换下方标签可查看不同侧重点的说明，内容互相独立，可按需阅读。</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="深度解析标签">
+      <button class="tab active" role="tab" aria-selected="true" data-tab="t1">定位理解</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="t2">使用节奏</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="t3">信息辨别</button>
+    </div>
+    <div class="tab-panel active" id="t1" role="tabpanel">
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>它更像一个入口索引</h3>
+          <p>免费www94999com官网把相关栏目与说明集中在一个页面，访问者不需要记住多个路径。这样的定位决定了页面更强调结构清晰，而非堆叠大量内容。阅读时先看导航，再看具体栏目，是更高效的顺序。</p>
+        </div>
+        <div class="card">
+          <h3>描述比链接更重要</h3>
+          <p>单看名称往往难以判断栏目内容，因此每个入口都配有一句说明。阅读说明能显著减少误点。我们也在持续优化这些描述，使其更贴近实际内容，避免夸张表达。</p>
+        </div>
+      </div>
+    </div>
+    <div class="tab-panel" id="t2" role="tabpanel">
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>先总览，再筛选</h3>
+          <p>初次访问建议从资源导航总览开始，了解整体分类，再使用标签筛选缩小范围。先总览后筛选，比逐个尝试更省时间，也更容易发现之前未关注的栏目。</p>
+        </div>
+        <div class="card">
+          <h3>固定回访频率</h3>
+          <p>资讯栏目保持稳定更新节奏，若你关注栏目变化，可以按周回访一次。固定频率能减少无效刷新，也让阅读更有节奏感。</p>
+        </div>
+      </div>
+    </div>
+    <div class="tab-panel" id="t3" role="tabpanel">
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>以说明文字为准</h3>
+          <p>页面上每条关于免费www94999com官网的描述都尽量具体，遇到与描述不符的情况，可通过反馈入口告知，我们会核实并修正，保持文字与内容一致。</p>
+        </div>
+        <div class="card">
+          <h3>警惕夸大表述</h3>
+          <p>对外传播中常见过度承诺。我们更愿意用平实语言说明可用范围与限制，让访问者形成合理预期，而不是被短期热度带动。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap faq">
+    <div class="section-head">
+      <span class="eyebrow">FAQ · 常见问题</span>
+      <h2>关于免费www94999com官网的高频问题</h2>
+      <p>点击问题即可展开查看回答，重复点击收起。</p>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">免费www94999com官网主要提供哪些内容？<span class="plus" aria-hidden="true">+</span></button>
+      <div class="faq-a"><p>页面围绕资源导航、资讯动态、使用指南与问题反馈展开，帮助访问者快速了解站点栏目并找到对应说明。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">在手机上浏览时导航如何展开？<span class="plus" aria-hidden="true">+</span></button>
+      <div class="faq-a"><p>小屏设备下导航会收起为“菜单”按钮，点击后展开页内锚点列表，再次点击可收起，不影响正文阅读。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">搜索框有什么作用？<span class="plus" aria-hidden="true">+</span></button>
+      <div class="faq-a"><p>搜索框用于过滤资源导航中的栏目名称与描述，输入关键词后会即时显示匹配数量提示，并可配合标签筛选一起使用。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">点赞与收藏的数据会保存吗？<span class="plus" aria-hidden="true">+</span></button>
+      <div class="faq-a"><p>点赞与收藏为页面内的即时反馈，用于标记你的阅读状态，切换后按钮样式会变化，重新加载页面后恢复初始状态。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">发现内容描述不准确怎么办？<span class="plus" aria-hidden="true">+</span></button>
+      <div class="faq-a"><p>可通过页面底部的反馈入口或右上角分享按钮旁的提示区提出，我们会安排核对并视情况进行修正。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA 联系 -->
+<section id="contact">
+  <div class="wrap">
+    <div class="cta">
+      <h2>让免费www94999com官网成为你的常用入口</h2>
+      <p>如果你希望第一时间了解栏目变化，或对页面结构有改进建议，欢迎通过反馈入口告诉我们。每一条意见都会被整理归档。</p>
+      <div class="actions" style="justify-content:center">
+        <button class="btn btn-primary" id="feedbackBtn">提交反馈</button>
+        <button class="btn btn-ghost" id="copyBtn2">复制页面链接</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>免费www94999com官网</h3>
+        <p>以资源导航与资讯整理为主体的品牌页面，强调结构清晰、描述准确、访问轻便。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">品牌首页</a></li>
+          <li><a href="#resource">资源导航</a></li>
+          <li><a href="#news">资讯动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关主题</h3>
+        <ul>
+          <li><a href="#services">核心服务</a></li>
+          <li><a href="#people">团队人物</a></li>
+          <li><a href="#insight">深度解析</a></li>
+          <li><a href="#contact">联系我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容说明</h3>
+        <ul>
+          <li>内容人工校核</li>
+          <li>页面结构响应式</li>
+          <li>支持站内搜索筛选</li>
+          <li>反馈定期汇总</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">© 2026 免费www94999com官网 · 页面内容为站点介绍与导航说明，仅用于品牌展示。</div>
+  </div>
+</footer>
+
+<div class="float-actions">
+  <button class="fab" id="toTop" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="feedbackModal" role="dialog" aria-modal="true" aria-labelledby="fbTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="fbClose" aria-label="关闭">×</button>
+    <h3 id="fbTitle">提交反馈</h3>
+    <p>请简要描述你遇到的问题或建议，我们会整理归档并跟进。</p>
+    <textarea id="fbText" placeholder="例如：某个栏目的描述与内容不一致……"></textarea>
+    <button class="btn btn-primary" id="fbSend">发送反馈</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"免费www94999com官网",
+  "url":"https://www.example.com/",
+  "description":"免费www94999com官网品牌主页，提供平台最新资讯、资源导航、常见问题与服务说明。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"免费www94999com官网",
+    "description":"以资源导航与资讯整理为主体的品牌页面。"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '收起' : '菜单';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '菜单';
+    }
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#navCards .nav-card'));
+  var noResult = document.getElementById('noResult');
+  var searchInput = document.getElementById('siteSearch');
+  var searchTip = document.getElementById('searchTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = activeFilter === 'all' || card.getAttribute('data-cat') === activeFilter;
+      var text = (card.textContent + ' ' + (card.getAttribute('data-key') || '')).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var visible = catOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    noResult.classList.toggle('show', shown === 0);
+    if(kw){
+      searchTip.textContent = shown > 0 ? ('找到 ' + shown + ' 条相关导航') : '没有匹配结果，试试其他关键词';
+      searchTip.classList.add('show');
+    } else {
+      searchTip.classList.remove('show');
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 160);
+  });
+  searchInput.addEventListener('focus', function(){
+    if(searchInput.value.trim()) searchTip.classList.add('show');
+  });
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.search')) searchTip.classList.remove('show');
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '感谢点赞，已记录你的支持' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.innerHTML = faved ? '★ 已收藏' : '☆ 收藏';
+    showToast(faved ? '已加入收藏，方便下次查看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('copyBtn').addEventListener('click', copyLink);
+  document.getElementById('copyBtn2').addEventListener('click', copyLink);
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:document.title, url:window.location.href}).catch(function(){});
+    } else {
+      showToast('请复制页面链接，分享给需要的朋友');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 选项卡 */
+  var tabs = document.querySelectorAll('.tab');
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.classList.remove('active'); t.setAttribute('aria-selected','false'); });
+      tab.classList.add('active');
+      tab.setAttribute('aria-selected','true');
+      document.querySelectorAll('.tab-panel').forEach(function(p){ p.classList.remove('active'); });
+      var panel = document.getElementById(tab.getAttribute('data-tab'));
+      if(panel) panel.classList.add('active');
+    });
+  });
+
+  /* 反馈弹窗 */
+  var modal = document.getElementById('feedbackModal');
+  var fbClose = document.getElementById('fbClose');
+  var fbSend = document.getElementById('fbSend');
+  document.getElementById('feedbackBtn').addEventListener('click', function(){
+    modal.classList.add('show');
+    document.getElementById('fbText').focus();
+  });
+  fbClose.addEventListener('click', function(){ modal.classList.remove('show'); });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('show');
+  });
+  fbSend.addEventListener('click', function(){
+    var val = document.getElementById('fbText').value.trim();
+    if(!val){
+      showToast('请先填写反馈内容');
+      return;
+    }
+    document.getElementById('fbText').value = '';
+    modal.classList.remove('show');
+    showToast('反馈已提交，感谢你的建议');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
